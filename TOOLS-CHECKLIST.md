@@ -1,0 +1,588 @@
+# 560 planned tools
+
+65 verified/implemented tools, 495 remaining. See [PROGRESS.md](PROGRESS.md) and [RESULTS.md](RESULTS.md).
+
+
+## Image (60)
+- [x] Image compressor
+- [x] Background remover
+- [x] Passport photo maker
+- [x] Colour palette extractor
+- [x] Image resizer
+- [ ] Crop photo
+- [x] JPG to PNG
+- [x] PNG to JPG
+- [x] WebP to PNG
+- [x] WebP encoder
+- [ ] Signature resizer
+- [x] Text watermark
+- [ ] Face blur brush
+- [ ] Meme maker
+- [ ] Photo collage
+- [ ] Favicon generator
+- [ ] 20 KB photo
+- [ ] 50 KB photo
+- [ ] 100 KB photo
+- [ ] 200 KB photo
+- [ ] 35 × 45 mm print
+- [x] Square avatar
+- [ ] EXIF remover
+- [ ] EXIF viewer
+- [x] Rotate image
+- [x] Mirror image
+- [x] Invert colours
+- [x] Grayscale
+- [x] Sepia
+- [x] Brightness
+- [x] Contrast
+- [x] Saturation
+- [ ] Sharpen
+- [x] Pixelate
+- [x] Rounded corners
+- [x] Border maker
+- [ ] Transparent padding
+- [ ] Replace colour
+- [ ] Duotone
+- [ ] Posterize
+- [ ] Dither
+- [ ] Pencil edges
+- [ ] Halftone
+- [x] Vignette
+- [ ] Noise overlay
+- [ ] Contact sheet
+- [ ] Vertical stitch
+- [ ] Horizontal stitch
+- [ ] Split into tiles
+- [ ] Image difference
+- [ ] Pixel inspector
+- [ ] Histogram
+- [ ] DPI calculator
+- [ ] SVG rasterizer
+- [ ] BMP encoder
+- [ ] AVIF decoder
+- [ ] GIF frame extractor
+- [ ] Photo negative print sheet
+- [x] Circle crop
+- [ ] Alpha mask
+
+## PDF & documents (50)
+- [x] Merge PDF
+- [x] Compress PDF
+- [x] JPG to PDF
+- [x] Resume builder
+- [ ] Split PDF
+- [ ] PDF to JPG
+- [ ] PDF to PNG
+- [ ] Rotate PDF
+- [ ] Page numbers
+- [ ] PDF watermark
+- [ ] Protect PDF
+- [ ] Unlock with password
+- [ ] Extract PDF text
+- [ ] Reorder pages
+- [ ] Delete pages
+- [ ] Extract pages
+- [ ] Reverse PDF
+- [ ] Duplicate pages
+- [ ] Insert blank pages
+- [ ] PDF metadata
+- [ ] Clear PDF metadata
+- [ ] Crop PDF
+- [ ] A4 resize
+- [ ] Letter resize
+- [ ] Two up PDF
+- [ ] Booklet imposition
+- [ ] Flatten forms
+- [ ] Fill PDF forms
+- [ ] PDF signature
+- [ ] Stamp date
+- [ ] PDF headers
+- [ ] PDF footers
+- [ ] PDF thumbnail sheet
+- [ ] PDF page dimensions
+- [ ] PDF image extraction
+- [ ] PNG to PDF
+- [ ] Text to PDF
+- [ ] Markdown to PDF
+- [ ] HTML to PDF
+- [ ] DOCX text extractor
+- [ ] DOCX to HTML
+- [ ] CSV to XLSX
+- [ ] XLSX to CSV
+- [ ] CSV to PDF
+- [ ] Lined paper
+- [ ] Graph paper
+- [ ] Dot grid
+- [ ] Cover letter builder
+- [ ] Envelope labels
+- [ ] PDF grayscale
+
+## Text & writing (50)
+- [x] Word counter
+- [x] Slug generator
+- [ ] Case converter
+- [ ] Deduplicate lines
+- [ ] Sort lines
+- [ ] Readability
+- [ ] Placeholder prose generator
+- [ ] Find and replace
+- [ ] Text diff
+- [ ] Sentence counter
+- [ ] Paragraph counter
+- [ ] Syllable estimate
+- [ ] Reading time
+- [ ] Keyword frequency
+- [ ] Ngrams
+- [ ] Acrostic builder
+- [ ] Reverse words
+- [ ] Reverse letters
+- [ ] Shuffle lines
+- [ ] Number lines
+- [ ] Wrap lines
+- [ ] Join lines
+- [ ] Trim spaces
+- [ ] Remove empty lines
+- [ ] Strip punctuation
+- [ ] Remove emoji
+- [ ] Strip accents
+- [ ] Smart quotes
+- [ ] Plain quotes
+- [ ] Extract emails
+- [ ] Extract links
+- [ ] Extract numbers
+- [ ] Count vowels
+- [ ] Anagram checker
+- [ ] Palindrome checker
+- [ ] Acronym builder
+- [ ] Alphabetize names
+- [ ] Prefix lines
+- [ ] Suffix lines
+- [ ] Filter lines
+- [ ] Split by delimiter
+- [ ] Transpose text columns
+- [ ] Morse translator
+- [ ] Braille transliteration
+- [ ] Markdown table builder
+- [ ] Markdown preview
+- [ ] Unicode normalization
+- [ ] Invisible character detector
+- [ ] Rhyme ending finder
+- [ ] Concordance
+
+## Creator & social (60)
+- [x] YouTube thumbnail preview
+- [x] Script timer
+- [x] Teleprompter
+- [x] Hashtag formatter
+- [x] Subtitle converter
+- [ ] Title counter
+- [ ] Caption spacing
+- [ ] Aspect ratio
+- [ ] Video bitrate
+- [ ] Reels safe zones
+- [ ] Shorts safe zones
+- [ ] TikTok safe zones
+- [ ] YouTube chapters
+- [ ] Subtitle shift
+- [ ] Subtitle merge
+- [ ] Subtitle reading speed
+- [ ] SRT validator
+- [ ] Transcript cleaner
+- [ ] Podcast show notes
+- [ ] Shot list
+- [ ] Storyboard planner
+- [ ] Video file size
+- [ ] Timecode converter
+- [ ] Frame duration
+- [ ] Slow motion factor
+- [ ] Time lapse interval
+- [ ] Audio storage
+- [ ] Podcast ad revenue
+- [ ] YouTube RPM
+- [ ] Stream upload budget
+- [ ] Twitch panel resize
+- [ ] Channel banner preview
+- [ ] Profile grid slicer
+- [ ] Carousel planner
+- [ ] Story background
+- [ ] Quote card
+- [ ] Lower third designer
+- [ ] End screen layout
+- [ ] Thumbnail contrast
+- [ ] Video title variants
+- [ ] Description template
+- [ ] Comment picker
+- [ ] Engagement rate
+- [ ] Follower growth
+- [ ] Posting calendar
+- [ ] Thread splitter
+- [ ] Bio counter
+- [ ] LinkedIn post preview
+- [ ] Pinned comment builder
+- [ ] Sponsor disclosure builder
+- [ ] Creator rate estimate
+- [ ] Collaboration brief
+- [ ] Podcast timestamps
+- [ ] Clip duration sum
+- [ ] Playlist runtime
+- [ ] Livestream countdown
+- [ ] Vlog checklist
+- [ ] Alt text planner
+- [ ] Hashtag groups
+- [ ] Caption karaoke timing
+
+## Finance & calculators (60)
+- [x] EMI calculator
+- [x] GST calculator
+- [x] Age calculator
+- [ ] SIP returns
+- [ ] Compound interest
+- [ ] Discount
+- [ ] Percentage
+- [ ] Loan eligibility
+- [ ] Take home salary
+- [ ] Tip split
+- [ ] Currency formatter
+- [ ] Simple interest
+- [ ] Savings goal
+- [ ] Inflation
+- [ ] Real return
+- [ ] Rule of 72
+- [ ] Doubling time
+- [ ] Mortgage payment
+- [ ] Loan amortization
+- [ ] Prepayment savings
+- [ ] Refinance comparison
+- [ ] Rent vs buy
+- [ ] Debt snowball
+- [ ] Credit card payoff
+- [ ] Retirement corpus
+- [ ] Withdrawal runway
+- [ ] Emergency fund
+- [ ] Net worth
+- [ ] Budget split
+- [ ] Hourly to annual
+- [ ] Overtime pay
+- [ ] Bonus after tax
+- [ ] Raise percentage
+- [ ] VAT calculator
+- [ ] Sales tax
+- [ ] Capital gain
+- [ ] Dividend yield
+- [ ] Bond current yield
+- [ ] CAGR
+- [ ] IRR
+- [ ] NPV
+- [ ] Payback period
+- [ ] Fixed deposit
+- [ ] Recurring deposit
+- [ ] Lease payment
+- [ ] Car affordability
+- [ ] Fuel cost
+- [ ] Trip split
+- [ ] Unit price
+- [ ] Bulk savings
+- [ ] Bill proration
+- [ ] Date difference
+- [ ] Working days
+- [ ] Time addition
+- [ ] Ratio simplifier
+- [ ] Weighted average
+- [ ] Fraction calculator
+- [ ] Scientific calculator
+- [ ] Random integer
+- [ ] Rounding helper
+
+## Developer (60)
+- [x] QR generator
+- [x] JSON formatter
+- [x] Password generator
+- [x] Base64 tool
+- [ ] URL codec
+- [ ] UUID generator
+- [ ] SHA digest
+- [ ] Regex tester
+- [ ] Colour converter
+- [ ] CSS gradient
+- [ ] JSON schema validation
+- [ ] JSON to CSV
+- [ ] CSV to JSON
+- [ ] YAML to JSON
+- [ ] JSON to YAML
+- [ ] XML formatter
+- [ ] XML to JSON
+- [ ] HTML escape
+- [ ] HTML minify
+- [ ] CSS minify
+- [ ] JS beautifier
+- [ ] SQL formatter
+- [ ] Markdown to HTML
+- [ ] JWT payload viewer
+- [ ] Unix timestamp
+- [ ] Cron explainer
+- [ ] HTTP status lookup
+- [ ] MIME lookup
+- [ ] User agent parser
+- [ ] Query string parser
+- [ ] URL builder
+- [ ] Data URI maker
+- [ ] Binary text codec
+- [ ] Hex text codec
+- [ ] Base32 codec
+- [ ] Unicode code points
+- [ ] ASCII table
+- [ ] Number base converter
+- [ ] Bitwise calculator
+- [ ] CIDR range
+- [ ] CSS shadow
+- [ ] CSS radius
+- [ ] Flexbox playground
+- [ ] Grid playground
+- [ ] CSS clamp
+- [ ] px to rem
+- [ ] Tailwind colour finder
+- [ ] Contrast checker
+- [ ] SVG optimizer
+- [ ] Path length
+- [ ] JSON path picker
+- [ ] JSON diff
+- [ ] Gitignore builder
+- [ ] Dockerfile template
+- [ ] Environment file parser
+- [ ] Lorem JSON records
+- [ ] CSV delimiter detector
+- [ ] Semver comparison
+- [ ] TypeScript type generator
+- [ ] Escape JS strings
+
+## Business (40)
+- [x] Invoice generator
+- [ ] Quotation
+- [ ] Receipt
+- [ ] Profit margin
+- [ ] Break even
+- [ ] Business names
+- [ ] UPI link
+- [ ] WhatsApp link
+- [ ] Purchase order
+- [ ] Packing slip
+- [ ] Credit note
+- [ ] Timesheet
+- [ ] Payroll estimate
+- [ ] Freelance rate
+- [ ] Consulting proposal
+- [ ] Meeting agenda
+- [ ] Meeting minutes
+- [ ] Expense report
+- [ ] Travel reimbursement
+- [ ] Inventory reorder
+- [ ] Safety stock
+- [ ] Economic order quantity
+- [ ] Stock turnover
+- [ ] Cash runway
+- [ ] Burn rate
+- [ ] Markup
+- [ ] Wholesale price
+- [ ] Marketplace fees
+- [ ] Shipping weight
+- [ ] Customer lifetime value
+- [ ] Acquisition cost
+- [ ] Churn rate
+- [ ] Monthly recurring revenue
+- [ ] Sales commission
+- [ ] Sales forecast
+- [ ] Lead conversion
+- [ ] Shift planner
+- [ ] Business card
+- [ ] Email signature
+- [ ] Payment reminder
+
+## Education (40)
+- [ ] Marks percentage
+- [ ] CGPA converter
+- [ ] Study timer
+- [ ] Timetable
+- [ ] APA citation
+- [ ] MLA citation
+- [ ] Linear equation
+- [ ] Quadratic roots
+- [ ] GPA
+- [ ] Final grade needed
+- [ ] Attendance target
+- [ ] Flashcards
+- [ ] Quiz maker
+- [ ] Spelling practice
+- [ ] Multiplication drill
+- [ ] Fraction drill
+- [ ] Prime check
+- [ ] Prime factors
+- [ ] GCD
+- [ ] LCM
+- [ ] Pythagoras
+- [ ] Triangle area
+- [ ] Circle geometry
+- [ ] Sphere geometry
+- [ ] Cylinder geometry
+- [ ] Slope
+- [ ] Midpoint
+- [ ] Distance between points
+- [ ] Standard deviation
+- [ ] Median and mode
+- [ ] Permutations
+- [ ] Combinations
+- [ ] Binomial probability
+- [ ] Matrix product
+- [ ] Determinant
+- [ ] Polynomial evaluation
+- [ ] Arithmetic sequence
+- [ ] Geometric sequence
+- [ ] Molar mass
+- [ ] Ohms law
+
+## Health & lifestyle (30)
+- [ ] BMI
+- [ ] Calorie estimate
+- [ ] Water intake
+- [ ] Sleep cycles
+- [ ] Due date
+- [ ] Resting energy
+- [ ] Waist height ratio
+- [ ] Target heart rate
+- [ ] Running pace
+- [ ] Race time predictor
+- [ ] Steps distance
+- [ ] Walking duration
+- [ ] Workout intervals
+- [ ] One rep estimate
+- [ ] Protein estimate
+- [ ] Macro split
+- [ ] Recipe scaler
+- [ ] Meal planner
+- [ ] Grocery list
+- [ ] Habit tracker
+- [ ] Meditation timer
+- [ ] Sleep duration
+- [ ] Cycle calendar
+- [ ] Pregnancy weeks
+- [ ] Pet age estimate
+- [ ] Garden spacing
+- [ ] Paint quantity
+- [ ] Tile coverage
+- [ ] Moving boxes
+- [ ] Packing checklist
+
+## SEO & marketing (40)
+- [ ] Keyword density
+- [ ] Search snippet preview
+- [ ] Robots generator
+- [ ] Sitemap helper
+- [ ] UTM builder
+- [ ] Ad copy limits
+- [ ] Meta tags
+- [ ] Open Graph preview
+- [ ] Twitter card tags
+- [ ] Canonical tag
+- [ ] Hreflang tags
+- [ ] FAQ schema
+- [ ] Article schema
+- [ ] Product schema
+- [ ] Local business schema
+- [ ] Breadcrumb schema
+- [ ] Event schema
+- [ ] Recipe schema
+- [ ] Video schema
+- [ ] Organization schema
+- [ ] Redirect map
+- [ ] URL deduplicator
+- [ ] Heading outline
+- [ ] Alt attribute audit
+- [ ] Internal link extractor
+- [ ] Anchor text analysis
+- [ ] Link attributes
+- [ ] Title pixel width
+- [ ] Meta description audit
+- [ ] SERP CTR
+- [ ] Cost per click
+- [ ] Cost per thousand
+- [ ] Return on ad spend
+- [ ] Campaign budget
+- [ ] Email open rate
+- [ ] Bounce rate
+- [ ] A B significance
+- [ ] Keyword clustering
+- [ ] Content brief
+- [ ] Sitemap URL extractor
+
+## AI prompts (30)
+- [x] AI image prompt generator
+- [ ] Video prompt
+- [ ] Thumbnail prompt
+- [ ] Logo prompt
+- [ ] Story prompt
+- [ ] Resume prompt
+- [ ] Product photography prompt
+- [ ] Interior prompt
+- [ ] Character sheet prompt
+- [ ] Icon set prompt
+- [ ] Pattern prompt
+- [ ] Poster prompt
+- [ ] Landing page prompt
+- [ ] Email sequence prompt
+- [ ] Ad campaign prompt
+- [ ] Podcast prompt
+- [ ] Lesson prompt
+- [ ] Quiz prompt
+- [ ] Study coach prompt
+- [ ] Interview practice prompt
+- [ ] Code review prompt
+- [ ] Test case prompt
+- [ ] Debug prompt
+- [ ] Data analysis prompt
+- [ ] Meeting summary prompt
+- [ ] Research plan prompt
+- [ ] Translation prompt
+- [ ] Proofreading prompt
+- [ ] Recipe prompt
+- [ ] Travel itinerary prompt
+
+## Units (40)
+- [x] Unit converter
+- [ ] Length
+- [ ] Mass
+- [ ] Temperature
+- [ ] Data size
+- [ ] Speed
+- [ ] Area
+- [ ] Volume
+- [ ] Time
+- [ ] Pressure
+- [ ] Energy
+- [ ] Power
+- [ ] Force
+- [ ] Torque
+- [ ] Angle
+- [ ] Frequency
+- [ ] Density
+- [ ] Acceleration
+- [ ] Flow rate
+- [ ] Fuel economy
+- [ ] Data transfer rate
+- [ ] Digital resolution
+- [ ] Illuminance
+- [ ] Electric charge
+- [ ] Voltage
+- [ ] Resistance
+- [ ] Capacitance
+- [ ] Inductance
+- [ ] Magnetic flux
+- [ ] Radiation dose
+- [ ] Dynamic viscosity
+- [ ] Kinematic viscosity
+- [ ] Thermal conductivity
+- [ ] Specific heat
+- [ ] Cooking spoons
+- [ ] Shoe sizes
+- [ ] Typography units
+- [ ] Paper sizes
+- [ ] Jewellery weight
+- [ ] Wire gauge
